@@ -21,7 +21,7 @@ Security monitoring,
 Attendance management,
 Crowd analysis,
 Human movement tracking,
-Public safety applications,
+Public safety applications
 
 Tech Stack
 Python
